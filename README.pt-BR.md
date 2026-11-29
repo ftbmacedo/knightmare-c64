@@ -14,7 +14,7 @@ O desenvolvimento começou com uma adaptação para o Commodore 64 realizada com
 
 Posteriormente, o projeto passou por um longo processo de desenvolvimento e refinamento com a ajuda do ChatGPT, da OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, ajustes gráficos, adaptações de músicas e efeitos sonoros, além de testes e comparações com o jogo original. O objetivo sempre foi alcançar a maior fidelidade possível, respeitando as características e limitações do hardware do Commodore 64.
 
-O projeto chegou agora à versão 0.3.0 de Knightmare para o Commodore 64 NTSC. As fases 1, 2 e 3 estão totalmente concluídas e jogáveis, enquanto as fases 4 a 8 permanecem em desenvolvimento.
+O projeto chegou à versão 0.4.0 de Knightmare para o Commodore 64 NTSC. As fases 1 a 4 estão totalmente concluídas e jogáveis, marcando a metade do desenvolvimento do jogo. As fases 5 a 8 permanecem em desenvolvimento.
 
 O projeto continua em evolução. Minha intenção é implementar gradualmente as fases restantes até que seja possível jogar Knightmare do início ao fim no Commodore 64, preservando ao máximo a experiência do jogo original.
 
@@ -29,6 +29,16 @@ Fausto Macedo
 Desenvolvido para o Commodore 64 NTSC, com testes realizados no emulador VICE e em hardware original.
 
 A compatibilidade com computadores PAL ainda não foi validada.
+
+## Formato de distribuição
+
+A partir da versão 0.4.0, o projeto passa a ser distribuído exclusivamente no formato D64 (imagem de disco do Commodore 1541).
+
+Devido ao crescimento do jogo e às limitações dos 64 KB de memória RAM do Commodore 64, foi implementada uma nova arquitetura de carregamento a partir do disco. Os recursos de cada fase são carregados individualmente conforme necessário, permitindo um gerenciamento mais eficiente da memória.
+
+Essa arquitetura estabelece a base para a implementação das oito fases do jogo.
+
+As versões anteriores em formato PRG permanecem disponíveis para fins históricos.
 
 ## Créditos e agradecimentos
 
@@ -86,3 +96,19 @@ Recriação em MMBasic para Colour Maximite 2:
 
 ### Fase 3 — Chefe
 ![Fase 3 — Chefe](screenshots/stage3_boss.png)
+
+### Fase 4 — Jogabilidade
+
+![Jogabilidade da fase 4](screenshots/stage4_gameplay.png)
+
+### Fase 4 — Demônios
+
+![Demônios da fase 4](screenshots/stage4_demons.png)
+
+### Fase 4 — Rio e pontes
+
+![Rio e pontes da fase 4](screenshots/stage4_river.png)
+
+### Fase 4 — Batalha contra o chefe
+
+![Chefe da fase 4](screenshots/stage4_boss.png)
