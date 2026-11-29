@@ -14,7 +14,7 @@ O desenvolvimento começou com uma adaptação para o Commodore 64 realizada com
 
 Posteriormente, o projeto passou por um longo processo de desenvolvimento e refinamento com a ajuda do ChatGPT, da OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, ajustes gráficos, adaptações de músicas e efeitos sonoros, além de testes e comparações com o jogo original. O objetivo sempre foi alcançar a maior fidelidade possível, respeitando as características e limitações do hardware do Commodore 64.
 
-O projeto chegou à versão 0.5.0 de Knightmare para o Commodore 64 NTSC. As fases 1 a 5 estão concluídas e jogáveis. As fases 6 a 8 permanecem em desenvolvimento.
+O projeto chegou agora à versão 0.6.0 de Knightmare para o Commodore 64 NTSC. As fases 1 a 6 já estão jogáveis. As fases 7 e 8 permanecem em desenvolvimento.
 
 O projeto continua em evolução. Minha intenção é implementar gradualmente as fases restantes até que seja possível jogar Knightmare do início ao fim no Commodore 64, preservando ao máximo a experiência do jogo original.
 
@@ -128,3 +128,15 @@ Recriação em MMBasic para Colour Maximite 2:
 ### Fase 5 — Chefe
 
 ![Chefe da fase 5](screenshots/stage5_boss.png)
+
+### Fase 6 — Gameplay
+![Fase 6 Gameplay](screenshots/stage6_gameplay.png)
+
+### Fase 6 — Feiticeiros
+![Fase 6 Feiticeiros](screenshots/stage6_sorcerers.png)
+
+### Fase 6 — Zumbis
+![Fase 6 Zumbis](screenshots/stage6_zombies.png)
+
+### Fase 6 — Batalha contra o chefe
+![Fase 6 Boss](screenshots/stage6_boss.png)
