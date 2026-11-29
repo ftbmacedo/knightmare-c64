@@ -14,8 +14,7 @@ Development began with an initial Commodore 64 adaptation created with the assis
 
 The project then went through an extensive process of development and refinement with the help of ChatGPT, developed by OpenAI. Using the original MSX ROM and its Z80 disassembly as the primary references, countless corrections, reimplementations, graphical improvements, music and sound effect adaptations, as well as extensive testing and comparisons with the original game, were carried out. The goal has always been to achieve the highest possible level of fidelity while respecting the capabilities and limitations of the Commodore 64 hardware.
 
-The project has now reached version 0.3.0 of Knightmare for the Commodore 64 NTSC. Stages 1, 2, and 3 are fully completed and playable, while stages 4 through 8 remain under development.
-
+The project has now reached version 0.4.0 of Knightmare for the Commodore 64 NTSC. Stages 1 through 4 are fully completed and playable, marking the halfway point in the development of the game. Stages 5 through 8 remain under development.
 The project continues to evolve. My intention is to gradually implement the remaining stages until Knightmare can be played from beginning to end on the Commodore 64, staying as faithful as possible to the original experience.
 
 This is a personal, non-commercial fan project, created out of admiration for Konami's original work and the simple pleasure of bringing one of the MSX's greatest classics to another 8-bit platform.
@@ -29,6 +28,16 @@ Fausto Macedo
 Developed for the Commodore 64 NTSC, with testing performed using the VICE emulator and original Commodore 64 hardware.
 
 Compatibility with PAL systems has not yet been verified.
+
+## Distribution Format
+
+Starting with version 0.4.0, the project is distributed exclusively in D64 format (Commodore 1541 disk image).
+
+Due to the growing size of the game and the Commodore 64's 64 KB RAM limitation, a new disk-based loading architecture has been implemented. Individual stage resources are now loaded from disk as needed, allowing more efficient memory management.
+
+This architecture provides the foundation for implementing all eight stages of the game.
+
+Previous PRG releases remain available for historical purposes.
 
 ## Credits and Acknowledgments
 
@@ -84,3 +93,19 @@ MMBasic recreation for the Colour Maximite 2:
 
 ### Stage 3 — Boss Battle
 ![Stage 3 Boss](screenshots/stage3_boss.png)
+
+### Stage 4 — Gameplay
+
+![Stage 4 Gameplay](screenshots/stage4_gameplay.png)
+
+### Stage 4 — Demons
+
+![Stage 4 Demons](screenshots/stage4_demons.png)
+
+### Stage 4 — River and Bridges
+
+![Stage 4 River and Bridges](screenshots/stage4_river.png)
+
+### Stage 4 — Boss Battle
+
+![Stage 4 Boss](screenshots/stage4_boss.png)
