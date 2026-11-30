@@ -1,142 +1,164 @@
-# KNIGHTMARE — Commodore 64
-
 *Um projeto de fã — Fausto Macedo (2026)*
 
 [English](README.md) | **Português (Brasil)**
 
-Knightmare, lançado pela Konami em 1986 para o MSX, tem um significado muito especial para mim. Foi o primeiro jogo que joguei no MSX durante minha infância e é um dos títulos mais icônicos da plataforma.
+**Versão 1.0.0 — Jogo completo (NTSC)**
 
-Décadas depois, como colecionador e entusiasta de retrocomputadores, tive a oportunidade de conhecer melhor o Commodore 64. Foi então que surgiu a ideia: por que não trazer Knightmare também para essa máquina? Achei que seria interessante ver um dos meus jogos favoritos ganhar uma versão para outro computador clássico de 8 bits, procurando preservar ao máximo a experiência do MSX original.
+[Baixe a versão mais recente](https://github.com/ftbmacedo/knightmare-c64/releases)
 
-Em 2026, ano em que Knightmare celebra seu 40º aniversário, essa ideia se transforma em uma adaptação para o Commodore 64.
+Knightmare, lançado pela Konami em 1986 para o MSX, ocupa um lugar muito especial no meu coração. Foi o primeiro jogo que joguei em um MSX durante a minha infância e continua sendo um dos títulos mais icônicos da plataforma.
 
-O desenvolvimento começou com uma adaptação para o Commodore 64 realizada com a ajuda da inteligência artificial Claude, da Anthropic, utilizando como ponto de partida recursos da recriação de Knightmare em MMBasic, desenvolvida por Leonardo Nicolas para o Colour Maximite 2.
+Décadas depois, como colecionador e entusiasta da retrocomputação, tive a oportunidade de conhecer melhor o Commodore 64. Foi então que surgiu uma ideia: por que não trazer Knightmare também para essa máquina? Achei que seria interessante ver um dos meus jogos favoritos chegar a outro clássico computador de 8 bits, preservando ao máximo a experiência original do MSX.
 
-Posteriormente, o projeto passou por um longo processo de desenvolvimento e refinamento com a ajuda do ChatGPT, da OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, ajustes gráficos, adaptações de músicas e efeitos sonoros, além de testes e comparações com o jogo original. O objetivo sempre foi alcançar a maior fidelidade possível, respeitando as características e limitações do hardware do Commodore 64.
+Em 2026, quando Knightmare comemora seu 40º aniversário, essa ideia se tornou uma adaptação para o Commodore 64.
 
-O projeto chegou agora à versão 0.6.0 de Knightmare para o Commodore 64 NTSC. As fases 1 a 6 já estão jogáveis. As fases 7 e 8 permanecem em desenvolvimento.
+O desenvolvimento começou com uma adaptação inicial para o Commodore 64 criada com o auxílio do Claude, inteligência artificial desenvolvida pela Anthropic, utilizando como ponto de partida recursos da recriação de Knightmare em MMBasic desenvolvida por Leonardo Nicolas para o Colour Maximite 2.
 
-O projeto continua em evolução. Minha intenção é implementar gradualmente as fases restantes até que seja possível jogar Knightmare do início ao fim no Commodore 64, preservando ao máximo a experiência do jogo original.
+O projeto passou então por um extenso processo de desenvolvimento e refinamento com o auxílio do ChatGPT, desenvolvido pela OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, melhorias gráficas, adaptações de músicas e efeitos sonoros, além de extensivos testes e comparações com o jogo original. O objetivo sempre foi alcançar o maior nível de fidelidade possível, respeitando as capacidades e limitações do hardware do Commodore 64.
 
-Este é um projeto pessoal, sem fins comerciais, criado por admiração ao trabalho original da Konami e pelo prazer de trazer um dos grandes clássicos do MSX para outra plataforma de 8 bits.
+O projeto chegou à versão 1.0.0 de Knightmare para o Commodore 64 NTSC. Todas as oito fases estão jogáveis, incluindo seus respectivos chefes e a sequência de encerramento do jogo.
 
-Espero que vocês se divirtam jogando tanto quanto eu me diverti — e me desafiei — desenvolvendo esta adaptação!
+O que começou como um experimento pessoal finalmente se tornou um jogo completo. Quarenta anos após seu lançamento original, a aventura de Popolon pode agora ser vivenciada do início ao fim no Commodore 64.
+
+Este é um projeto pessoal, não comercial, desenvolvido por um fã, motivado pela admiração pelo trabalho original da Konami e pelo simples prazer de trazer um dos maiores clássicos do MSX para outra plataforma de 8 bits.
+
+Espero que vocês se divirtam jogando esta adaptação tanto quanto eu me diverti — e me desafiei — durante seu desenvolvimento!
 
 Fausto Macedo
 
+## Esforço de Desenvolvimento
+
+- **Início do desenvolvimento:** 27/10/2026
+- **Conclusão do desenvolvimento:** 30/11/2026
+- **Período de desenvolvimento:** 35 dias
+- **Dedicação pessoal estimada:** 250 horas
+- **Desenvolvimento, análises e testes assistidos por IA:** 100 horas estimadas
+
+Esses valores são estimativas aproximadas e refletem uma intensa colaboração entre criatividade humana, conhecimento técnico e inteligência artificial. Os períodos estimados podem se sobrepor.
+
 ## Compatibilidade
 
-Desenvolvido para o Commodore 64 NTSC, com testes realizados no emulador VICE e em hardware original.
+Desenvolvido para o Commodore 64 NTSC, com testes realizados utilizando o emulador VICE e o hardware original do Commodore 64.
 
-A compatibilidade com computadores PAL ainda não foi validada.
+A compatibilidade com sistemas PAL ainda não foi verificada.
 
-## Formato de distribuição
+## Formato de Distribuição
 
-A partir da versão 0.4.0, o projeto passa a ser distribuído exclusivamente no formato D64 (imagem de disco do Commodore 1541).
+A partir da versão 0.4.0, o projeto é distribuído exclusivamente no formato D64 (imagem de disco do Commodore 1541).
 
-Devido ao crescimento do jogo e às limitações dos 64 KB de memória RAM do Commodore 64, foi implementada uma nova arquitetura de carregamento a partir do disco. Os recursos de cada fase são carregados individualmente conforme necessário, permitindo um gerenciamento mais eficiente da memória.
+Devido ao tamanho crescente do jogo e à limitação de 64 KB de RAM do Commodore 64, foi implementada uma nova arquitetura de carregamento por disco. Os recursos individuais de cada fase são carregados conforme necessário, permitindo um gerenciamento mais eficiente da memória.
 
-Essa arquitetura estabelece a base para a implementação das oito fases do jogo.
+Essa arquitetura permite jogar todas as oito fases do jogo completo em uma única imagem de disco.
 
-As versões anteriores em formato PRG permanecem disponíveis para fins históricos.
+As versões anteriores permanecem disponíveis para fins históricos.
 
-## Créditos e agradecimentos
+## Créditos e Agradecimentos
 
-- **Konami** — Criação do Knightmare original para MSX (1986).
-
-- **Leonardo Nicolas** — Recriação em MMBasic, cujos recursos serviram como ponto de partida para a adaptação.
-
+- **Konami** — Criadora do Knightmare original para MSX (1986).
+- **Leonardo Nicolas** — Recriação em MMBasic cujos recursos serviram como ponto de partida para esta adaptação.
 - **Claude (Anthropic)** — Adaptação inicial para o Commodore 64.
+- **ChatGPT (OpenAI)** — Desenvolvimento, refinamentos, correções de bugs e implementação de funcionalidades.
+- **Fausto Macedo** — Idealização, coordenação, testes, validação e direção do desenvolvimento do projeto.
 
-- **ChatGPT (OpenAI)** — Desenvolvimento, refinamentos, correções e implementação de recursos.
+Projeto independente, não oficial, não comercial e desenvolvido por um fã.
 
-- **Fausto Macedo** — Idealização, coordenação do projeto, testes, validação e direção do desenvolvimento.
-
-Projeto independente, não oficial e sem fins comerciais.
-
-Recriação em MMBasic para Colour Maximite 2:
+Recriação em MMBasic para o Colour Maximite 2:
 [https://github.com/leonicolas/knightmare-cmm2](https://github.com/leonicolas/knightmare-cmm2)
 
-## Capturas de tela
+## Capturas de Tela
 
-### Tela de título
-![Tela de título do Knightmare C64](screenshots/title.png)
+### Tela de Abertura
+![Tela de abertura do Knightmare C64](screenshots/title.png)
 
 ### Jogabilidade
-![Knightmare C64 em execução](screenshots/gameplay.png)
+![Jogabilidade do Knightmare C64](screenshots/gameplay.png)
 
-### Ponte sobre o rio
-![Ponte da primeira fase](screenshots/bridge.png)
+### Ponte sobre o Rio
+![Ponte sobre o rio](screenshots/bridge.png)
 
-### Chefe da primeira fase
-![Chefe da primeira fase do Knightmare C64](screenshots/stage1-boss.png)
+### Fase 1 — Chefe
+![Chefe da fase 1](screenshots/stage1-boss.png)
 
-![Fase 2 - Jogabilidade](screenshots/stage2_gameplay.png)
+### Fase 2 — Jogabilidade
+![Jogabilidade da fase 2](screenshots/stage2_gameplay.png)
 
-**Fase 2 — Robôs**
+### Fase 2 — Robôs
+![Robôs da fase 2](screenshots/stage2_robots.png)
 
-![Fase 2 - Robôs](screenshots/stage2_robots.png)
+### Fase 2 — Esqueletos
+![Esqueletos da fase 2](screenshots/stage2_skeletons.png)
 
-**Fase 2 — Esqueletos**
-
-![Fase 2 - Esqueletos](screenshots/stage2_skeletons.png)
-
-**Fase 2 — Chefe**
-
-![Fase 2 - Chefe](screenshots/stage2_boss.png)
+### Fase 2 — Chefe
+![Chefe da fase 2](screenshots/stage2_boss.png)
 
 ### Fase 3 — Jogabilidade
-![Fase 3 — Jogabilidade](screenshots/stage3_gameplay.png)
+![Jogabilidade da fase 3](screenshots/stage3_gameplay.png)
 
-### Fase 3 — Inimigos espirais
-![Fase 3 — Inimigos espirais](screenshots/stage3_spirals.png)
+### Fase 3 — Inimigos em Espiral
+![Inimigos em espiral da fase 3](screenshots/stage3_spirals.png)
 
-### Fase 3 — Rio e pontes
-![Fase 3 — Rio e pontes](screenshots/stage3_river.png)
+### Fase 3 — Rio e Pontes
+![Rio e pontes da fase 3](screenshots/stage3_river.png)
 
 ### Fase 3 — Chefe
-![Fase 3 — Chefe](screenshots/stage3_boss.png)
+![Chefe da fase 3](screenshots/stage3_boss.png)
 
 ### Fase 4 — Jogabilidade
-
 ![Jogabilidade da fase 4](screenshots/stage4_gameplay.png)
 
 ### Fase 4 — Demônios
-
 ![Demônios da fase 4](screenshots/stage4_demons.png)
 
-### Fase 4 — Rio e pontes
-
+### Fase 4 — Rio e Pontes
 ![Rio e pontes da fase 4](screenshots/stage4_river.png)
 
-### Fase 4 — Batalha contra o chefe
-
+### Fase 4 — Chefe
 ![Chefe da fase 4](screenshots/stage4_boss.png)
 
-### Fase 5 — Gameplay
-
-![Gameplay da fase 5](screenshots/stage5_gameplay.png)
+### Fase 5 — Jogabilidade
+![Jogabilidade da fase 5](screenshots/stage5_gameplay.png)
 
 ### Fase 5 — Fantasmas
-
 ![Fantasmas da fase 5](screenshots/stage5_ghosts.png)
 
-### Fase 5 — Inimigos amarelos
-
+### Fase 5 — Inimigos Amarelos
 ![Inimigos amarelos da fase 5](screenshots/stage5_yellowfaces.png)
 
 ### Fase 5 — Chefe
-
 ![Chefe da fase 5](screenshots/stage5_boss.png)
 
-### Fase 6 — Gameplay
-![Fase 6 Gameplay](screenshots/stage6_gameplay.png)
+### Fase 6 — Jogabilidade
+![Jogabilidade da fase 6](screenshots/stage6_gameplay.png)
 
 ### Fase 6 — Feiticeiros
-![Fase 6 Feiticeiros](screenshots/stage6_sorcerers.png)
+![Feiticeiros da fase 6](screenshots/stage6_sorcerers.png)
 
 ### Fase 6 — Zumbis
-![Fase 6 Zumbis](screenshots/stage6_zombies.png)
+![Zumbis da fase 6](screenshots/stage6_zombies.png)
 
-### Fase 6 — Batalha contra o chefe
-![Fase 6 Boss](screenshots/stage6_boss.png)
+### Fase 6 — Chefe
+![Chefe da fase 6](screenshots/stage6_boss.png)
+
+### Fase 7 — Convés
+![Convés da fase 7](screenshots/stage7_deck.png)
+
+### Fase 7 — Jogabilidade
+![Jogabilidade da fase 7](screenshots/stage7_gameplay1.png)
+
+### Fase 7 — Inimigos
+![Inimigos da fase 7](screenshots/stage7_gameplay2.png)
+
+### Fase 7 — Chefe
+![Chefe da fase 7](screenshots/stage7_boss.png)
+
+### Fase 8 — Jogabilidade
+![Jogabilidade da fase 8](screenshots/stage8_gameplay.png)
+
+### Fase 8 — Chefe Final
+![Chefe final da fase 8](screenshots/stage8_boss.png)
+
+### Vitória
+![Tela de vitória](screenshots/stage8_beaten.png)
+
+### Encerramento do Jogo
+![Encerramento do jogo](screenshots/stage8_end.png)
