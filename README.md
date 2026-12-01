@@ -8,6 +8,8 @@
 
 [Download the latest release](https://github.com/ftbmacedo/knightmare-c64/releases)
 
+🎮 [Watch the gameplay video on YouTube](https://youtu.be/-jxq235NC5Y)
+
 Knightmare, released by Konami in 1986 for the MSX, holds a very special place in my heart. It was the first game I ever played on an MSX during my childhood, and it remains one of the platform's most iconic titles.
 
 Decades later, as a collector and retrocomputing enthusiast, I had the opportunity to become more familiar with the Commodore 64. That's when an idea came to mind: why not bring Knightmare to this machine as well? I thought it would be interesting to see one of my favorite games make its way to another classic 8-bit computer, while preserving as much of the original MSX experience as possible.
