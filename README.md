@@ -4,7 +4,7 @@
 
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-**Version 1.0.0 — Complete Game (NTSC)**
+**Version 1.0.1 — Complete Game (NTSC)**
 
 [Download the latest release](https://github.com/ftbmacedo/knightmare-c64/releases)
 
@@ -18,7 +18,7 @@ Development began with an initial Commodore 64 adaptation created with the assis
 
 The project then went through an extensive process of development and refinement with the help of ChatGPT, developed by OpenAI. Using the original MSX ROM and its Z80 disassembly as the primary references, countless corrections, reimplementations, graphical improvements, music and sound effect adaptations, as well as extensive testing and comparisons with the original game, were carried out. The goal has always been to achieve the highest possible level of fidelity while respecting the capabilities and limitations of the Commodore 64 hardware.
 
-The project has now reached version 1.0.0 of Knightmare for the Commodore 64 NTSC. All eight stages are fully playable, including their boss battles and the game's ending sequence.
+The project reached version 1.0.0 on November 30, 2026. Version 1.0.1, released on December 1, 2026, introduces graphical improvements, gameplay refinements, performance optimizations and bug fixes.
 
 What began as a personal experiment has finally become a complete game. Forty years after its original release, Popolon's adventure can now be experienced from beginning to end on the Commodore 64.
 
@@ -37,6 +37,26 @@ Fausto Macedo
 - **Estimated AI-assisted development, analysis and testing:** 100 hours
 
 These figures are approximate estimates, reflecting an intensive collaboration between human creativity, technical judgment and artificial intelligence. The estimated periods may overlap.
+
+## What's New in Version 1.0.1
+
+- Improved Ghost, Zombie, Bat and Fire Monster sprites.
+- Corrected enemy shadows and death animations.
+- Fixed projectile collision during the Stage 1 boss battle.
+- Improved Stage 7 boss speed and respawn positions.
+- Corrected reward collection and river crossing in Stage 6.
+- Improved enemy wave distribution and performance in Stage 6.
+- Added Turbo Fire mode.
+
+## Controls
+
+- **Joystick (Port 2):** Move and fire.
+- **F1:** Pause / Resume.
+- **T:** Enable / Disable Turbo Fire.
+
+When Turbo Fire is enabled, holding down the joystick fire button causes Popolon to fire continuously, reducing repetitive effort and joystick wear.
+
+Version 1.0.1 passed extensive regression testing across all eight stages using VICE 3.9 NTSC, with both virtual IEC and true drive emulation.
 
 ## Compatibility
 
