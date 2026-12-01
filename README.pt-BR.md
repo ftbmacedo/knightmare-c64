@@ -4,7 +4,7 @@
 
 [English](README.md) | **Português (Brasil)**
 
-**Versão 1.0.0 — Jogo completo (NTSC)**
+**Versão 1.0.1 — Jogo Completo (NTSC)**
 
 [Baixe a versão mais recente](https://github.com/ftbmacedo/knightmare-c64/releases)
 
@@ -18,7 +18,7 @@ O desenvolvimento começou com uma adaptação inicial para o Commodore 64 criad
 
 O projeto passou então por um extenso processo de desenvolvimento e refinamento com o auxílio do ChatGPT, desenvolvido pela OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, melhorias gráficas, adaptações de músicas e efeitos sonoros, além de extensivos testes e comparações com o jogo original. O objetivo sempre foi alcançar o maior nível de fidelidade possível, respeitando as capacidades e limitações do hardware do Commodore 64.
 
-O projeto chegou à versão 1.0.0 de Knightmare para o Commodore 64 NTSC. Todas as oito fases estão jogáveis, incluindo seus respectivos chefes e a sequência de encerramento do jogo.
+O projeto chegou à versão 1.0.0 em 30 de novembro de 2026. A versão 1.0.1, lançada em 1º de dezembro de 2026, introduz melhorias gráficas, refinamentos na jogabilidade, otimizações de desempenho e correções de bugs.
 
 O que começou como um experimento pessoal finalmente se tornou um jogo completo. Quarenta anos após seu lançamento original, a aventura de Popolon pode agora ser vivenciada do início ao fim no Commodore 64.
 
@@ -37,6 +37,26 @@ Fausto Macedo
 - **Desenvolvimento, análises e testes assistidos por IA:** 100 horas estimadas
 
 Esses valores são estimativas aproximadas e refletem uma intensa colaboração entre criatividade humana, conhecimento técnico e inteligência artificial. Os períodos estimados podem se sobrepor.
+
+## Novidades da versão 1.0.1
+
+- Aprimoramento dos sprites do Ghost, Zombie, Bat e Fire Monster.
+- Correção das sombras e animações de morte dos inimigos.
+- Correção da colisão dos disparos durante o confronto com o chefe da fase 1.
+- Ajustes na velocidade e nas posições de reaparecimento do chefe da fase 7.
+- Correção da coleta de recompensas e da travessia do rio na fase 6.
+- Melhorias na distribuição das ondas de inimigos e no desempenho da fase 6.
+- Implementação do modo Turbo Fire.
+
+## Controles
+
+- **Joystick (porta 2):** Movimentação e disparo.
+- **F1:** Pausar / Retomar.
+- **T:** Ativar / Desativar o Turbo Fire.
+
+Com o Turbo Fire ativado, basta manter pressionado o botão de disparo do joystick para que Popolon atire continuamente, reduzindo o esforço repetitivo e o desgaste do joystick.
+
+A versão 1.0.1 passou por uma extensa regressão integral das oito fases no VICE 3.9 NTSC, tanto em IEC virtual quanto em true drive.
 
 ## Compatibilidade
 
