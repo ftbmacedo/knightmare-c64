@@ -20,7 +20,7 @@ O desenvolvimento começou com uma adaptação inicial para o Commodore 64 criad
 
 O projeto passou então por um extenso processo de desenvolvimento e refinamento com o auxílio do ChatGPT, desenvolvido pela OpenAI. Utilizando a ROM original do MSX e seu disassembly Z80 como principais referências, foram realizadas inúmeras correções, reimplementações, melhorias gráficas, adaptações de músicas e efeitos sonoros, além de extensivos testes e comparações com o jogo original. O objetivo sempre foi alcançar o maior nível de fidelidade possível, respeitando as capacidades e limitações do hardware do Commodore 64.
 
-O projeto chegou à versão 1.0.0 em 30 de novembro de 2026. A versão 1.0.1, lançada em 1º de dezembro de 2026, introduz melhorias gráficas, refinamentos na jogabilidade, otimizações de desempenho e correções de bugs.
+O projeto chegou à versão 1.0.0 em 30 de novembro de 2026. A versão 1.0.2, lançada em 3 de dezembro de 2026, introduz melhorias gráficas, refinamentos na jogabilidade, otimizações de desempenho e correções de bugs.
 
 O que começou como um experimento pessoal finalmente se tornou um jogo completo. Quarenta anos após seu lançamento original, a aventura de Popolon pode agora ser vivenciada do início ao fim no Commodore 64.
 
