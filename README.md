@@ -8,7 +8,7 @@
 
 [Download the latest release](https://github.com/ftbmacedo/knightmare-c64/releases)
 
-🎮 [Watch the gameplay video on YouTube](https://youtu.be/-jxq235NC5Y)
+🎮 [Watch the gameplay video on YouTube](https://youtu.be/x2YIjK5o1Y4)
 
 Knightmare, released by Konami in 1986 for the MSX, holds a very special place in my heart. It was the first game I ever played on an MSX during my childhood, and it remains one of the platform's most iconic titles.
 
